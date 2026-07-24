@@ -37,7 +37,7 @@ Definición de la contraseña del usuario administrador `root` durante el asiste
 ### 3. Interfaz de MySQL Workbench
 Pantalla principal de MySQL Workbench mostrando la conexión **Local instance MySQL80** lista para ingresar.
 
-![Instancia Local de Workbench](/img/workbench_home.png)
+![Instancia Local de Workbench](image4.png)
 
 ---
 
